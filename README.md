@@ -25,13 +25,9 @@ Proyek ini merupakan implementasi nyata (real hardware) dari simulasi Tinkercad 
 
 # Dokumentasi Proyek
 
-## Link Simulasi Tinkercad
-
-https://www.tinkercad.com/things/dYwf132GiWC-sistem-indikator-kapasitas-parkir-otomatis?sharecode=lcrc7gmavFSwcXQfQI9msCLo-CvpQElX4j-LYubi71M
-
 ## Link Video Demonstrasi
 
-https://youtu.be/kXOhVmy5K78
+https://youtu.be/-F_BXS37D5c?si=qDK_gD9WVgtsAJ1I
 
 ---
 
